@@ -1,0 +1,12 @@
+<html>
+		<head>
+				<title>list 2</title>
+		</head>
+<body>
+		<ul>
+			<li>virat kholi
+				<img src="https://im.rediff.com/cricket/2022/sep/08vk.gif"/>
+			</li>
+		</ul>
+</body>
+</html>

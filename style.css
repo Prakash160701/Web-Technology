@@ -1,0 +1,140 @@
+a{
+    text-decoration: none;
+}
+.prakash{
+    height: 98px;
+    width: 60%;
+    margin-top: 175px;
+    margin-left: 10px;
+
+}
+.kom{
+    font-family:Helvetica,Arial,sans-serif;
+    font-size: 28px;
+    margin-left: 39px;
+
+}
+.mok{
+    height: 350px;
+    width: 82%;
+    background-color: white;
+    margin-left: 80px;
+    border-radius: 10px;
+    margin-top: 130px;
+    box-shadow: 5px 5px 5px rgba(202, 203, 205, 0.37)
+}
+.kmo{
+    height: 50px;
+    width: 86.8%;
+    margin-left: 17px;
+    border: 1px solid #DDDDDD;
+    margin-top: 16px;
+    border-radius: 5px;
+    padding-left: 16px;
+    font-size: 17px;
+    font-family:Helvetica,Arial,sans-serif;
+}
+.okm{
+    height: 48px;
+    width: 86.8%;
+    margin-left: 17px;
+    border: 1px solid #DDDDDD;
+    margin-top: 12px;
+    border-radius: 5px;
+    padding-left: 16px;
+    font-size: 17px;
+    font-family:Helvetica,Arial,sans-serif;
+    padding-top: 1px;
+}
+.ni{
+    font-size: 20px;
+    font-family:Helvetica,Arial,sans-serif;
+    height: 49px;
+    width: 92%;
+    margin-left: 17px;
+    border-radius: 5px;
+    border: none;
+    background-color: #0866FF;
+    color: white;
+    font-weight: 600;
+    margin-top: 14px;
+    cursor: pointer;
+}
+.gotten{
+    font-family:Helvetica,Arial,sans-serif;
+    font-size: 14px;
+    text-align: center;
+    margin-top: 17px;
+    color: #0866FF;  
+}
+.gotten:hover{
+    text-decoration: none;
+}
+.wen{
+    font-size: 17px;
+    font-family:Helvetica,Arial,sans-serif;
+    height: 46px;
+    width: 49%;
+    margin-left: 102px;
+    border-radius: 5px;
+    border: none;
+    background-color: #42B72A;
+    color: #FFFFFF;
+    font-weight: 600;
+    margin-top: 19px;
+    cursor: pointer;
+}
+.apage{
+    color: black;
+    font-family:Helvetica,Arial,sans-serif;
+    font-weight: 600;   
+    text-decoration: none;
+}
+.tum{
+    height: 500px;
+    width: 45.8%;
+    border: 1px solid #DBDBDB;
+    margin-left: 26%;
+    background-color: white;
+    font-family: "Fraunces",serif;
+}
+.lass{
+    height: 34px;
+    width: 74%;
+    margin-left: 40px;
+    border: 1px solid #DDDDDD;
+    margin-top: 137px;
+    border-radius: 4px;
+    padding-left: 7px;
+    font-size: 12px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #FAFAFA;
+}
+.sal{
+    height: 34px;
+    width: 74%;
+    margin-left: 40px;
+    border: 1px solid #DDDDDD;
+    margin-top: 6px;
+    border-radius: 4px;
+    padding-left: 7px;
+    font-size: 12px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #FAFAFA;
+}
+.gol{
+    font-size: 14px;
+    font-family:Helvetica,Arial,sans-serif;
+    height: 32px;
+    width: 77%;
+    margin-left: 40px;
+    border-radius: 5px;
+    border: none;
+    background-color: #4CB5F9;
+    color: white;
+    font-weight: 600;
+    margin-top: 14px;
+    cursor: pointer;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    opacity: 7;
+}

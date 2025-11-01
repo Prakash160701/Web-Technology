@@ -1,0 +1,92 @@
+.kit1{
+    height: 700px;
+    width: 52.5%;
+    border-radius: 5px;
+    background-color: rgb(0, 0, 0,0.8);   /*transparent*/
+    margin-top: 73px;
+    margin-left: 23.6%;
+    font-family: Netflix Sans,Helvetica Neue,Segoe UI,Roboto,Ubuntu,sans-serif;
+    
+}
+.kit2{
+    font-size: 32px;
+    color: white;
+    font-weight: 700;
+    margin-left: 65px;
+    padding-top: 47px;
+    font-family: Netflix Sans,Helvetica Neue,Segoe UI,Roboto,Ubuntu,sans-serif;
+
+}
+.kit3{
+    width: 73.5%;
+    margin-left: 65px;
+    height: 40px;
+    margin-top: 16px;
+    border-radius: 5px;
+    font-family: Netflix Sans,Helvetica Neue,Segoe UI,Roboto,Ubuntu,sans-serif;
+    font-weight: 600;
+    background-color: #E50914;
+    color: white;
+    font-size: 16px;
+    border: 1px solid #E50914;
+}
+.kit4{
+    background-color: #333333;
+    width: 73.5%;
+    margin-left: 65px;
+    height: 40px;
+    margin-top: 16px;
+    border-radius: 5px;
+    font-family: Netflix Sans,Helvetica Neue,Segoe UI,Roboto,Ubuntu,sans-serif;
+    font-weight: 600;
+    color: white;
+    font-size: 16px;
+    border: 1px solid #333333   ;
+}
+.kit5{
+    text-decoration: underline;
+    margin-left: 37.3%;
+    margin-top: 14px;
+    color: #FFFFFF;
+    cursor: pointer;
+        font-family: Netflix Sans,Helvetica Neue,Segoe UI,Roboto,Ubuntu,sans-serif;
+
+}
+.kit5:hover{
+    color: #B5B4B4;
+}
+.kit6{
+    margin-left: 62px;
+    float: left;
+}
+.kit7{
+    color: #B8B5B4;
+    float: left;
+    margin-left: 65px;
+    font-size: 16px;
+    font-family: Netflix Sans,Helvetica Neue,Segoe UI,Roboto,Ubuntu,sans-serif;
+    margin-top: 17px;
+}
+.kit8{
+    color: white;
+    font-size: 16px;
+    font-family: Netflix Sans,Helvetica Neue,Segoe UI,Roboto,Ubuntu,sans-serif;
+    font-weight: 700;
+}
+.kit9{
+    color: #838180;
+    margin-top: 19px;
+    font-size: 13px;
+    font-family: Netflix Sans,Helvetica Neue,Segoe UI,Roboto,Ubuntu,sans-serif;
+    margin-left: 65px;
+    font-weight: 500;
+}
+.kit10{
+    color:#247DF4;
+    font-size: 13px;
+    font-family: Netflix Sans,Helvetica Neue,Segoe UI,Roboto,Ubuntu,sans-serif;
+    text-decoration: underline;
+    margin-left: 65px;
+    margin-top: 8px;
+    cursor: pointer;
+}

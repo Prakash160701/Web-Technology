@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cookie&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <style>
+        .cart {
+            height: 40px;
+            width: 49%;
+            cursor: pointer;
+            text-align: center;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding-top: 15px;
+            font-weight: 700;
+            color: white;
+            background-color: black;
+            border-radius: 9px;
+            margin-top: 25px;
+            font-size: 18px;
+            float: left;
+        }
+
+        .add {
+            height: 40px;
+            width: 49%;
+            cursor: pointer;
+            text-align: center;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding-top: 15px;
+            font-weight: 700;
+            color: black;
+            background-color: #FFDD00;
+            border-radius: 9px;
+            margin-top: 25px;
+            font-size: 18px;
+            float: left;
+
+        }
+
+        .pin {
+            height: 40px;
+            width: 65%;
+            border: 1px solid #ECECEC;
+            color: #757575;
+            float: left;
+            padding-left: 10px;
+            border-radius: 9px;
+            margin-top: 15px;
+            margin-left: 15px;
+
+        }
+
+        .ton {
+            float: left;
+            height: 40px;
+            margin-top: 15px;
+            border-radius: 9px;
+            width: 20%;
+            background-color: black;
+            color: white;
+            border: none;
+        }
+
+        .Date {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding-left: 15px;
+            font-size: 17px;
+            margin-top: 12px;
+            font-weight: 500;
+        }
+
+        .tech{
+            font-size: 13px;
+            color: #ADADAD;
+            margin-top: 10px;
+            padding-left: 15px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            float: left;
+            cursor: pointer;
+            margin-bottom: 15px;
+        }
+        
+        .rate{
+            height: 90px;
+            width: 17%;
+            margin-left: 15px;
+            margin-top: 8px;
+            
+        }
+        .pro{
+            height: 440px;
+            width: 31.5%;
+            margin-left: 10px;
+            float: left;
+        }
+        .RECENT{
+            height: 370px;
+            width: 19%;
+            float: left;
+            margin-left: 10px;
+        }
+        .des{
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: 15px;
+            font-weight: 500;
+        }
+        .lu{
+            color: white;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: 19px;
+            font-weight: 600;
+            margin: 0px;
+        }
+
+        .ill{
+            list-style: none;
+            font-size: 15px;
+            padding-top: 25px;
+            font-weight: 400;
+            cursor: pointer;
+        }    
+    </style>
+</head>
+
+<body>
+    <div style="width: 77.8%;margin: auto;">
+        <div style="height: 135px; width: 30%;">
+        </div>
+        <div style="float: left;">
+            <div>
+                <img src="https://www.beyoung.in/api/cache/catalog/products/oversize_t_shirt_men/pick3_oversize/plain_oversized_t-shirt_combo_pick_any_3_base_100x133.jpg"
+                    alt="" height="130px">
+            </div>
+
+            <div style="margin-top: 0.5px;">
+                <img src="https://www.beyoung.in/api/cache/catalog/products/oversize_t_shirt_men/pick3_oversize/plain_oversized_t-shirt_combo_pick_any_3_hover_100x133.jpg"
+                    alt="" height="130px">
+            </div>
+
+            <div style="margin-top: 0.5px;">
+                <img src="https://www.beyoung.in/api/cache/catalog/products/printed_oversized_t-shirt/pick_any_3_plain_oversized_t-shirt_combo_feature_image_22_10_2024_100x133.jpg"
+                    alt="" height="130px">
+            </div>
+
+            <div style="margin-top: 0.5px;">
+                <img src="https://www.beyoung.in/api/cache/catalog/products/oversize_t_shirt_men/plain_oversized_t-shirt_combo_pick_any_3_model_slide_1_20_05_2025_100x133.jpg"
+                    alt="" height="130px">
+            </div>
+
+            <div style="margin-top: 0.5px;">
+                <img src="https://www.beyoung.in/api/cache/catalog/products/oversize_t_shirt_men/plain_oversized_t-shirt_combo_pick_any_3_model_slide_2_25_04_2025_100x133.jpg"
+                    alt="" height="130px">
+            </div>
+        </div>
+        <div>
+            <div style="height: 680px;width: 43.3%;float: left;margin-left: 4px;float: left;">
+                <img src="https://www.beyoung.in/api/cache/catalog/products/oversize_t_shirt_men/pick3_oversize/plain_oversized_t-shirt_combo_pick_any_3_base_700x933.jpg"
+                    alt="" height="680px" width="100%">
+            </div>
+        </div>
+        <div style="height: 1630px;width: 44%;float: left;margin-left: 40px;float: left;overflow: scroll;height: 680px;">
+            <img src="https://www.beyoung.in/desktop/images/product-details/everydaybasics.png" alt="" width="25%">
+            <div
+                style="font-size: 20px;font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;font-weight: 500;padding-top: 10px;">
+                Pick Any 3: Plain Oversized T-Shirt Combo</div>
+            <div
+                style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;font-weight: 700;padding-top: 10px;font-size: 19px;">
+                ₹ 998 <strike style="color: #A9A9A9;">₹ 2598</strike> <span style="color: #F4D403;">(62% off)</span>
+            </div>
+            <div style="color: #787878;font-family: Arial, Helvetica, sans-serif;font-size: 12px;padding-top: 10px;">₹
+                332.67 Each</div>
+            <div
+                style="height: 15px;width: 18%;border: 1px solid #D1D1D1;border-radius: 20px;padding-left: 5px;font-size: 16px;font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;margin-top: 9px;padding-top: 4px;padding-bottom: 14px;">
+                4.9<i class="fa fa-star" aria-hidden="true" style="color: #F4D403;padding-left: 8px"></i> <span
+                    style="font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;color: #787878;font-size: 12px;">|
+                    348</span>
+            </div>
+            <div style="background-color: #F2FCFA;">
+                <div
+                    style="height: 90px;width: 100%;border: 1px solid #E1E9E7;border-radius:10px;margin-top: 35px;font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;font-size: 14px;font-weight: 600;">
+                    <img src="https://www.beyoung.in/mobile/images/product-details/offer-pop.svg" alt="" height="25px"
+                        width="30px" style="padding-top: 10px;padding-left: 10px;"> FLAT <span
+                        style="color: #00BFA5;">₹100</span> OFF <span style="color: #00BFA5;margin-left: 49%;">BEYOUNG100</span>
+                    <div
+                        style="height: 25px;width: 94%;border-radius: 10px;margin-top: 16px;margin-left: 4px;background-color: white;border: none;font-size: 12px;padding-top: 6px;padding-left: 20px;color: #969696;">
+                        Add any item worth ₹1 <span style="cursor: pointer;margin-left: 47%;">Show more offers ></span>
+                    </div>
+                </div>
+            </div>
+            <div style="clear: both;"></div>
+            <div style="margin-top: 30px;font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;float: left;">
+                <tr> Select Combo
+                    <p
+                        style="font-weight: 500;margin-top: 10px;margin-bottom: 6px;font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;">
+                        Color 1</p>
+                    <td><select name="" id=""
+                            style="height: 45px;width: 180px;padding-left: 10px;border: 1px solid #DDDDDD;border-radius: 3px;">
+                            <option value="">Select</option>
+                            <option value="">black</option>
+                            <option value="">Brick Brown</option>
+                            <option value="">Cream</option>
+                            <option value="">Light Grey</option>
+                            <option value="">lilac</option>
+                            <option value="">lilac zip sleeved</option>
+                            <option value="">pink</option>
+                            <option value="">Sea Green</option>
+                        </select></td>
+
+                    <p
+                        style="font-weight: 500;margin-top: 25px;margin-bottom: 6px;font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;">
+                        Color 2</p>
+                    <td><select name="" id=""
+                            style="height: 45px;width: 180px;padding-left: 10px;border: 1px solid #DDDDDD;border-radius: 3px;">
+                            <option value="">Select</option>
+                            <option value="">black</option>
+                            <option value="">Brick Brown</option>
+                            <option value="">Cream</option>
+                            <option value="">Light Grey</option>
+                            <option value="">lilac</option>
+                            <option value="">lilac zip sleeved</option>
+                            <option value="">pink</option>
+                            <option value="">Sea Green</option>
+                        </select></td>
+                    <p
+                        style="font-weight: 500;margin-top: 25px;margin-bottom: 6px;font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;">
+                        Color 3</p>
+                    <td><select name="" id=""
+                            style="height: 45px;width: 180px;padding-left: 10px;border: 1px solid #DDDDDD;border-radius: 3px;">
+                            <option value="">Select</option>
+                            <option value="">black</option>
+                            <option value="">Brick Brown</option>
+                            <option value="">Cream</option>
+                            <option value="">Light Grey</option>
+                            <option value="">lilac</option>
+                            <option value="">lilac zip sleeved</option>
+                            <option value="">pink</option>
+                            <option value="">Sea Green</option>
+                        </select></td>
+                </tr>
+            </div>
+            <div
+                style="margin-top: 30px;font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;float: left;margin-left: 20px;">
+                <tr> Size Guide >
+                    <p
+                        style="font-weight: 500;margin-top: 10px;margin-bottom: 6px;font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;">
+                        Size 1</p>
+                    <td><select name="" id=""
+                            style="height: 45px;width: 180px;padding-left: 10px;border: 1px solid #DDDDDD;border-radius: 3px;">
+                            <option value="">Select</option>
+                            <option value="">S</option>
+                            <option value="">M</option>
+                            <option value="">L</option>
+                            <option value="">XL</option>
+                            <option value="">XXl</option>
+                        </select></td>
+
+                    <p
+                        style="font-weight: 500;margin-top: 25px;margin-bottom: 6px;font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;">
+                        Size 2</p>
+                    <td><select name="" id=""
+                            style="height: 45px;width: 180px;padding-left: 10px;border: 1px solid #DDDDDD;border-radius: 3px;">
+                            <option value="">Select</option>
+                            <option value="">S</option>
+                            <option value="">M</option>
+                            <option value="">L</option>
+                            <option value="">XL</option>
+                            <option value="">XXl</option>
+                        </select></td>
+                    <p
+                        style="font-weight: 500;margin-top: 25px;margin-bottom: 6px;font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;">
+                        Size 3</p>
+                    <td><select name="" id=""
+                            style="height: 45px;width: 180px;padding-left: 10px;border: 1px solid #DDDDDD;border-radius: 3px;">
+                            <option value="">Select</option>
+                            <option value="">S</option>
+                            <option value="">M</option>
+                            <option value="">L</option>
+                            <option value="">XL</option>
+                            <option value="">XXl</option>
+                        </select></td>
+                </tr>
+            </div>
+            <div style="clear: both;"></div>
+            <div class="cart">
+                <i class="fa fa-shopping-cart" aria-hidden="true"></i> <span>Add to Cart</span>
+            </div>
+            <div class="add" style="margin-left: 10px;">
+                Buy Now
+            </div>
+            <div style="clear: both;"></div>
+            <div style="border: 3px solid #eeeeee;width: 100%;margin-top: 20px;"></div>
+            <div class="Date">Check Delivery Date</div>
+            <input type="text" placeholder="Enter Your City Pincode" class="pin">
+            <button class="ton">Check</button>
+            <div style="clear: both;"></div>
+            <div
+                style="display: flex;align-items: center;color: #616161;font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;font-weight: 500;">
+                <img src="https://www.beyoung.in/mobile/images/product-details/free-shippin.svg" alt="" height="40px"
+                    width="12%">
+                <span style="vertical-align: middle;">Free Shipping</span>
+            </div>
+            <div
+                style="display: flex;align-items: center;color: #616161;font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;font-weight: 500;">
+                <img src="https://www.beyoung.in/mobile/images/product-details/cod-pincode.svg" alt="" height="40px"
+                    width="12%">
+                Cash on delivery Available
+            </div>
+            <div style="border: 3px solid #f7f7f7;width: 100%;margin-top: 25px;"></div>
+            <div class="Date">Save extra with Offers</div>
+            <div
+                style="height: 60px;border: 1px solid #E1E9E7;border-radius:10px;margin-top: 35px;font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;font-size: 14px;font-weight: 600;">
+                <img src="https://assets.snapmint.com/assets/merchant/snap_logo_green.svg" alt="" height="40px"
+                    width="11%" style="padding-top: 10px;float: left;">
+
+                <div style="float: left;">
+                <div
+                    style="padding-top: 10px;font-weight: 700;font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">
+                    SNAPMINT</div>
+                    <div style="color: #969696;">Or Pay <b style="color: black;">₹333 </b>now, rest later via Beyoung Pay Later</div>
+                </div>
+                <div style="float: left;margin-top: 10px; margin-left: 64px;">
+                    <div style="border: 1px solid #73C4C7;padding: 2px;border-radius: 5px;font-size: 10px;color: #73C4C7;"> Buy on EMI  ></div>
+                </div>
+            </div>
+            <div style="border: 3px solid #f7f7f7;width: 100%;margin-top: 30px;"></div>
+            <div class="Date">Product Details</div>
+            <hr style="width: 93%;margin-top: 15px; border: 1px solid #F5F5F5;">
+
+            <div class="Date" style="font-size: 16px;">Specifications</div>
+            <div class="tech">Technical details and features</div>
+            <hr style="width: 93%; border: 1px solid #F5F5F5;">
+
+            <div class="Date" style="font-size: 16px;">Description</div>
+            <div class="tech">Product overview and details</div>
+           <hr style="width: 93%;margin-top: 15px; border: 1px solid #F5F5F5;">
+
+
+            <div class="Date" style="font-size: 16px;">Returns, Exchange, & Refund Policy</div>
+            <div class="tech">7 days easy returns and exchange</div>
+            <hr style="width: 93%;margin-top: 15px; border: 1px solid #F5F5F5;">
+
+
+            <div class="Date" style="font-size: 16px;">Marketed By</div>
+            <div class="tech">Company and distributor information</div>
+            <hr style="width: 93%;margin-top: 15px; border: 1px solid #F5F5F5;">
+
+            <div>
+                <div class="Date" style="font-size: 16px;">Ratings & Reviews</div>
+                <div style="font-size: 13px;height: 17px; width: 10%;float: left;margin-top: 10px;text-align: center;background-color: #F8E14C;padding-top: 3px;margin-left: 15px;border-radius: 5px;font-family: Arial, Helvetica, sans-serif;cursor: pointer;color: #928638;">
+                    4.9   <i class="fa fa-star" aria-hidden="true" style="color: black;"></i>
+                </div>
+                <div class="tech">348 ratings | 87 review</div>
+            </div>
+            <div style="clear: both;"></div>
+            <div class="rate" style="float: left;">
+                <img src="https://www.beyoung.in/api/cache/catalog/products/printed_oversized_t-shirt/Aqua%20Blue%20Plain%20Oversized%20T-shirt%20for%20Men2_13_02_2024_200x200.jpg" alt="" height="90px" width="100%" style="border-radius: 6px;">            
+            </div>
+             <div class="rate" style="float: left;margin-left: 7px;">
+                <img src="https://www.beyoung.in/api/cache/catalog/products/printed_oversized_t-shirt/Aqua%20Blue%20Plain%20Oversized%20T-shirt%20for%20Men_13_02_2024_200x200.jpg" alt="" height="90px" width="100%" style="border-radius: 6px;">            
+            </div>
+             <div class="rate" style="float: left; margin-left: 7px;">
+                <img src="https://www.beyoung.in/api/cache/catalog/products/printed_oversized_t-shirt/Brick%20Brown%20Plain%20Oversized%20T-shirt%20for%20Men%201_13_02_2024_200x200.jpg" alt="" height="90px" width="100%" style="border-radius: 6px;">            
+            </div>
+        </div>
+    </div>
+    <div style="clear: both;"></div>
+    <div style="width: 80%;margin: auto;">
+        <div style="font-size: 25px;font-family: Roboto, sans-serif;padding-top: 30px;padding-bottom: 30px;font-weight: 700;">PRODUCT INSIGHTS</div>
+        <div class="pro">
+            <img src="https://www.beyoung.in/api/cache/catalog/products/printed_oversized_t-shirt/Oversized-T-shirts-Master-Image_01_27_12_2024_822x990.jpg" alt="" height="440px" width="100%">
+        </div>
+        <div class="pro" style="margin-left: 20px;">
+            <img src="https://www.beyoung.in/api/cache/catalog/products/printed_oversized_t-shirt/Oversized-T-shirts-Master-Image_02_27_12_2024_822x990.jpg" alt="" height="440px" width="100%">
+        </div>
+         <div class="pro" style="margin-left: 20px;">
+            <img src="https://www.beyoung.in/api/cache/catalog/products/printed_oversized_t-shirt/oversized_t-shirt_master_image_combo_and_single_product%20(1)_822x990.jpg" alt="" height="440px" width="100%">
+        </div>
+        <div style="clear: both;"></div>
+        <hr style="width: 100%;border: 3px solid  #f7f7f7 ; margin-top: 60px;">
+        <div>
+            <div style="height: 108px; width: 20%;margin-left: 75px;margin-top: 20px;float: left;"> 
+                <img src="https://www.beyoung.in/mobile/images/product-details/Genuine.svg" alt="" height="108px" width="100%">
+                <div style="font-family: Roboto, sans-serif;font-size: 16px;font-weight: 500;text-align: center;margin-top: 10px;">Genuine Product</div>
+            </div>
+            <div style="height: 200px; width: 20%;margin-left: 160px;margin-top: 20px;float: left;"> 
+                <img src="https://www.beyoung.in/mobile/images/product-details/happy-customer.svg" alt="" height="108px" width="100%">
+                <div style="font-family: Roboto, sans-serif;font-size: 16px;font-weight: 500;text-align: center;">3M+ Happy Customers</div>
+            </div>
+            <div style="height: 200px; width: 20%;margin-left: 160px;margin-top: 20px;float: left;"> 
+                <img src="https://www.beyoung.in/mobile/images/product-details/Make-in-india.svg" alt="" height="108px" width="100%">
+                <div style="font-family: Roboto, sans-serif;font-size: 16px;font-weight: 500;text-align: center;">Made in India</div>
+            </div>
+        </div>
+        <div style="clear: both;"></div>
+        <hr style="width: 100%;border: 3px solid  #f7f7f7 ; margin-top: -10px;">
+    </div>
+    <div style="width: 80%;margin: auto;">
+        <div style="font-size: 15px;font-family: Roboto, sans-serif;padding-top: 20px;padding-bottom: 10px;font-weight: 600;padding-left: 20px;letter-spacing: 1px;">RECENTLY VIEWED</div>
+        <div class="RECENT">
+            <a href=""><img src="https://www.beyoung.in/api/cache/catalog/products/oversize_t_shirt_men/black_musafir_printed_t-shirt_base_5_5_2025_400x533.jpg" alt="" height="300px" width="100%" style="border-radius: 5px;"></a>
+            <div class="des">Black Musafir Printed T-Shirt</div>
+            <div class="des" style="color: #999999;">Embroidered T-shirt</div>
+            <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;font-weight: 600;padding-top: 8px;font-size: 15px;">
+                ₹599 <strike style="color: #A9A9A9;">₹1499</strike> <span style="color: #19CD64">(60% off)</span>
+            </div>
+        </div>
+        <div class="RECENT">
+            <a href=""><img src="https://www.beyoung.in/api/cache/catalog/products/new_shirt_upload_21_10_2022/black_hd_embroidered_dual_sleeves_oversized_t-shirt_base_400x533.jpg" alt="" height="300px" width="100%" style="border-radius: 5px;"></a>
+            <div class="des">Black HD Embroidered Dual Sle...</div>
+            <div class="des" style="color: #999999;">Everyday Xclusives</div>
+            <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;font-weight: 600;padding-top: 8px;font-size: 15px;">
+                ₹599 <strike style="color: #A9A9A9;">₹1199</strike> <span style="color: #19CD64">(50% off)</span>
+            </div>
+        </div>
+        <div class="RECENT">
+            <a href=""><img src="https://www.beyoung.in/api/cache/catalog/products/oversize_t_shirt_men/pista_green_allergic_to_human_puff_printed_oversized_t-shirt_base_18_04_2025_400x533.jpg" alt="" height="300px" width="100%" style="border-radius: 5px;"></a>
+            <div class="des">Pista Green Allergic To Human...</div>
+            <div class="des" style="color: #999999;">Mix Media Pattern</div>
+            <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;font-weight: 600;padding-top: 8px;font-size: 15px;">
+                ₹699 <strike style="color: #A9A9A9;">₹1699</strike> <span style="color: #19CD64">(59% off)</span>
+            </div>
+        </div>
+        <div class="RECENT">
+            <a href=""><img src="https://www.beyoung.in/api/cache/catalog/products/shirt_squre_image_update_21_1_2022/white_v-shaped_front_yoke_shirt_base_400x533.jpg" alt="" height="300px" width="100%" style="border-radius: 5px;"></a>
+            <div class="des">White V-Shaped Front Yoke Sh...</div>
+            <div class="des" style="color: #999999;">Shirts Reimagined</div>
+            <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;font-weight: 600;padding-top: 8px;font-size: 15px;">
+                ₹998 <strike style="color: #A9A9A9;">₹2499</strike> <span style="color: #19CD64">(60% off)</span>
+            </div>
+        </div>
+        <div class="RECENT">
+            <a href=""><img src="https://www.beyoung.in/api/cache/catalog/products/shirt_squre_image_update_21_1_2022/khaki_hooded_shirt_base_15_04_2025_400x533.jpg" alt="" height="300px" width="100%" style="border-radius: 5px;"></a>
+            <div class="des">Khaki Hooded Shirt</div>
+            <div class="des" style="color: #999999;">Summer Shirts</div>
+            <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;font-weight: 600;padding-top: 8px;font-size: 15px;">
+                ₹998 <strike style="color: #A9A9A9;">₹2999</strike> <span style="color: #19CD64">(67% off)</span>
+            </div>
+        </div>
+    </div>
+    <div style="clear: both;"></div>
+    <div style="width: 78.5%;margin: auto;">
+        <div style="font-size: 15px;font-family: Roboto, sans-serif;padding-top: 20px;padding-bottom: 10px;font-weight: 600;padding-left: 10px;letter-spacing: 1px;">SIMILAR PRODUCTS</div>
+        <div class="RECENT">
+            <img src="https://www.beyoung.in/api/cache/catalog/products/new_shirt_upload_21_10_2022/sea_green_plain_oversized_t-shirt_for_men_base_22_10_2024_400x533.jpg" alt="" height="300px" width="100%" style="border-radius: 5px;">
+            <div class="des" style="font-size: 17px; padding-top: 5px;">Sea Green Plain Oversized...</div>
+            <div class="des" style="color: #999999;margin-top: 4px;font-weight: 400;">Ovresized T-shirts</div>
+            <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;font-weight: 600;padding-top: 8px;font-size: 15px;">
+                ₹499 <strike style="color: #A9A9A9;">₹699</strike> <span style="color: #19CD64">(29% off)</span>
+            </div>
+        </div>
+        <div class="RECENT">
+            <img src="https://www.beyoung.in/api/cache/catalog/products/new_shirt_upload_21_10_2022/brick_brown_plain_oversized_t-shirt_for_men_base_22_10_2024_400x533.jpg" alt="" height="300px" width="100%" style="border-radius: 5px;">
+            <div class="des" style="font-size: 17px; padding-top: 5px;">Sea Green Plain Oversized...</div>
+            <div class="des" style="color: #999999;margin-top: 4px;font-weight: 400;">Ovresized T-shirts</div>
+            <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;font-weight: 600;padding-top: 8px;font-size: 15px;">
+                ₹499 <strike style="color: #A9A9A9;">₹699</strike> <span style="color: #19CD64">(29% off)</span>
+            </div>
+        </div>
+        <div class="RECENT">
+            <img src="https://www.beyoung.in/api/cache/catalog/products/new_shirt_upload_21_10_2022/black_plain_oversized_t-shirt_for_men_base_22_10_2024_400x533.jpg" alt="" height="300px" width="100%" style="border-radius: 5px;">
+            <div class="des" style="font-size: 17px; padding-top: 5px;">Sea Green Plain Oversized...</div>
+            <div class="des" style="color: #999999;margin-top: 4px;font-weight: 400;">Ovresized T-shirts</div>
+            <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;font-weight: 600;padding-top: 8px;font-size: 15px;">
+                ₹499 <strike style="color: #A9A9A9;">₹699</strike> <span style="color: #19CD64">(29% off)</span>
+            </div>
+        </div>
+        <div class="RECENT">
+            <img src="https://www.beyoung.in/api/cache/catalog/products/new_shirt_upload_21_10_2022/pink_plain_oversized_t-shirt_for_men_base_22_10_2024_400x533.jpg" alt="" height="300px" width="100%" style="border-radius: 5px;">
+            <div class="des" style="font-size: 17px; padding-top: 5px;">Sea Green Plain Oversized...</div>
+            <div class="des" style="color: #999999;margin-top: 4px;font-weight: 400;">Ovresized T-shirts</div>
+            <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;font-weight: 600;padding-top: 8px;font-size: 15px;">
+                ₹499 <strike style="color: #A9A9A9;">₹699</strike> <span style="color: #19CD64">(29% off)</span>
+            </div>
+        </div>
+        <div class="RECENT">
+            <img src="https://www.beyoung.in/api/cache/catalog/products/new_shirt_upload_21_10_2022/light_grey_plain_oversized_t-shirt_for_men_base_22_10_2024_400x533.jpg" alt="" height="300px" width="100%" style="border-radius: 5px;">
+           <div class="des" style="font-size: 17px; padding-top: 5px;">Sea Green Plain Oversized...</div>
+            <div class="des" style="color: #999999;margin-top: 4px;font-weight: 400;">Ovresized T-shirts</div>
+            <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;font-weight: 600;padding-top: 8px;font-size: 15px;">
+                ₹499 <strike style="color: #A9A9A9;">₹699</strike> <span style="color: #19CD64">(29% off)</span>
+            </div>
+        </div>
+         <div class="RECENT" style="margin-top: 35px;">
+            <img src="https://www.beyoung.in/api/cache/catalog/products/new_shirt_upload_21_10_2022/cream_plain_oversized_t-shirt_for_men_base_22_10_2024_400x533.jpg" alt="" height="300px" width="100%" style="border-radius: 5px;">
+           <div class="des" style="font-size: 17px; padding-top: 5px;">Sea Green Plain Oversized...</div>
+            <div class="des" style="color: #999999;margin-top: 4px;font-weight: 400;">Ovresized T-shirts</div>
+            <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;font-weight: 600;padding-top: 8px;font-size: 15px;">
+                ₹499 <strike style="color: #A9A9A9;">₹699</strike> <span style="color: #19CD64">(29% off)</span>
+            </div>
+        </div>
+         <div class="RECENT" style="margin-top: 35px;">
+            <img src="https://www.beyoung.in/api/cache/catalog/products/new_shirt_upload_21_10_2022/lilac_plain_oversized_t-shirt_for_men_base_22_10_2024_400x533.jpg" alt="" height="300px" width="100%" style="border-radius: 5px;">
+           <div class="des" style="font-size: 17px; padding-top: 5px;">Sea Green Plain Oversized...</div>
+            <div class="des" style="color: #999999;margin-top: 4px;font-weight: 400;">Ovresized T-shirts</div>
+            <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;font-weight: 600;padding-top: 8px;font-size: 15px;">
+                ₹499 <strike style="color: #A9A9A9;">₹699</strike> <span style="color: #19CD64">(29% off)</span>
+            </div>
+        </div>
+    </div>
+    <div style="clear: both;"></div>
+    <div style="background-color: #212121;width: 100%;height: 885px;">
+        <div style="width: 80%;margin: auto;margin-top: 80px">
+            <div style="height: 280px;width: 216px;float: left;margin-top: 80px;">
+                <ul class="lu"> SUPPORT
+                    <li class="ill">Track Order</li>
+                    <li class="ill" style="padding-top: 15px;">Returns & Exchange Policy</li>
+                    <li class="ill" style="padding-top: 15px;">FAQ's</li>
+                    <li class="ill" style="padding-top: 15px;">Term and Conditions</li>
+                    <li class="ill" style="padding-top: 15px;">Privacy Policy</li>
+                    <li class="ill" style="padding-top: 15px;">Shipping Policy</li>
+                    <li class="ill" style="padding-top: 15px;">Contact Us</li>
+                </ul>
+            </div>    
+            <div style="height: 280px;width: 133px;float: left;margin-left: 81px;margin-top: 80px;">
+                <ul class="lu">COMPANY
+                    <li class="ill">About Us</li>
+                    <li class="ill" style="padding-top: 15px;">Collaboration</li>
+                    <li class="ill" style="padding-top: 15px;">Career</li>
+                    <li class="ill" style="padding-top: 15px;">Media</li>
+                    <li class="ill" style="padding-top: 15px;">Beyoungistan</li>
+                    <li class="ill" style="padding-top: 15px;">Beyoung Blog</li>
+                    <li class="ill" style="padding-top: 15px;">Sitemap</li>
+                </ul>
+            </div>    
+            <div style="height: 280px;width: 277px;float: left;margin-left: 81px;margin-top: 80px;">
+                <ul class="lu">STORES NEAR ME
+                    <li class="ill">Udaipur</li>
+                    <li class="ill" style="padding-top: 15px;">Lucknow</li>
+                    <li class="ill" style="padding-top: 15px;">Ahmedabad</li>
+                    <li class="ill" style="padding-top: 15px;">Kota</li>
+                    <li class="ill" style="padding-top: 15px;">Mirzapur</li>
+                    <li class="ill" style="padding-top: 15px;">Bhilwara</li>
+                    <li class="ill" style="padding-top: 15px;">More</li>
+                </ul>
+            </div> 
+            <div style="height: 280px;width: 387px;float: left;margin-top: 80px;">
+                <ul class="lu"> LOCATION
+                    <li class="ill">support@beyoung.in</li>
+                    <li class="ill" style="padding-top: 15px;">Eklingpura Chouraha, Ahmedabad Main Road</li>
+                    <li class="ill" style="padding-top: 15px;">(NH 8- Near Mahadev Hotel) Udaipur, India- 313002</li>
+                </ul>
+            </div>
+            <div style="clear: both;"></div>   
+            <div style="color: white;padding-left: 42px;padding-top: 110px;font-size: 21px;font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;font-weight: 700;">WHY CHOOSE US?</div>    
+            <div style="color: white;padding-left: 42px;padding-top: 40px;font-size: 21px;font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;font-weight: 700;">POPULAR CATEGORIES</div>
+            <div style="color: white;padding-left: 42px;padding-top: 80px;font-size: 17px;font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;font-weight: 500;float: left;">
+                100% SECURE PAYMENT
+                <div style="height: 45px;width: 100%;padding-top: 36px;font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">
+                    <img src="https://www.beyoung.in/api/catalog/homepage-nov/homepage-jan25/footer/upi_footer.png" alt="" height="45px" width="100%">
+                </div>
+            </div>      
+            <div style="color: white;padding-left: 42px;padding-top: 80px;font-size: 17px;font-weight: 500;float: left;margin-left: 13%;font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;">
+                Follow us to see our cooler side
+                <a href="https://www.instagram.com/beyoung.in_official/"><div><i class="fa fa-instagram" aria-hidden="true" style="font-size: 35px;padding-top: 43px;float: left;color: white;"></i></div></a>
+                <a href="https://www.linkedin.com/company/beyoung-in/"><div><i class="fa fa-linkedin-square" aria-hidden="true" style="font-size: 35px;padding-top: 43px;float: left;margin-left: 10px;color: white;"></i></div></a>
+                <a href="https://www.facebook.com/beyoungfolks/"><div><i class="fa fa-facebook-official" aria-hidden="true" style="font-size: 35px;padding-top: 43px;float: left;margin-left: 10px;color: white;"></i></div></a>
+                <a href="https://x.com/BeyoungFolks"><div style="font-size: 35px;padding-top: 43px;float: left;margin-left: 10px;color: white;">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" class="bi bi-twitter-x" viewBox="0 0 16 16">
+                    <path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z"/></svg>
+                </div></a>
+                <a href="https://in.pinterest.com/beyoungfolks/"><div><i class="fa fa-pinterest-square" aria-hidden="true" style="font-size: 35px;padding-top: 43px;float: left;margin-left: 10px;color: white;"></i></div></a>
+                <a href="https://www.youtube.com/c/beyoungfolks"><div><i class="fa fa-youtube-play" aria-hidden="true" style="font-size: 35px;padding-top: 43px;float: left;margin-left: 10px;color: white;"></i></div></a>
+            </div>
+            <div style="clear: both;"></div>
+            <div style="text-align: center;color: white;font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;margin-top: 50px;font-weight: 500;">Copyright © 2025 Beyoung Folks Pvt Ltd. All rights reserved.</div>
+        </div>
+    </div>  
+</body> 
+
+</html>

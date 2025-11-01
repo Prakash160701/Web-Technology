@@ -1,0 +1,43 @@
+.mik1{
+    height: 335px;
+    width: 32.3%;
+    float: left;
+    margin-top: 40px;
+    cursor: pointer;
+}
+.mik2{
+    float: left;
+    font-family: Roboto,Arial,sans-serif;
+    font-size: 16px;
+    margin-left: 10px;
+    font-weight: 500;
+    color: white;  
+}
+.mik3{
+    font-size: 14px;
+    color: #A7A7A7;
+}
+.mik4{
+    height: 25px;
+    border-radius: 10px;
+    cursor: pointer;
+    background-color: #272727;
+    text-align: center;
+    padding-top: 10px;
+    font-family: "Roboto","Arial",sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    color: #F1F1F1;
+}
+.mik4:hover{
+    background-color: #F1F1F1;
+    color: black;
+}
+.mik5{
+    height: 40px;
+    width: 13.3%;
+    background-color: #272727;
+    border-radius: 10px;
+    margin-left: 12px;
+    cursor: pointer;
+}

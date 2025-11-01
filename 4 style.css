@@ -1,0 +1,112 @@
+.sam{
+    text-align: center;
+    font-family: apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans TC, Microsoft JhengHei, Meiryo UI, Helvetica, Arial, sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    margin-top: 12px;
+
+}
+.sam2{
+    text-align: center;
+    font-family: apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans TC, Microsoft JhengHei, Meiryo UI, Helvetica, Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    margin-top: 10px;
+    color: #222222;
+
+}
+.sam3{
+    background-color: white;
+}
+.sam3:hover{
+    background-color: #ECECEC;
+    transition: ease-in-out .2s;
+}
+.zoom:hover{
+    transition: ease-in-out .2s;
+    transform: scale(1.1);
+}
+.over{
+    overflow: hidden;
+}
+.sam4{
+    font-family: apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans TC, Microsoft JhengHei, Meiryo UI, Helvetica, Arial, sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    margin-top: 10px;
+    margin-left: 17px;
+}
+.sam5{
+    font-family: apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans TC, Microsoft JhengHei, Meiryo UI, Helvetica, Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    margin-top: 7px;
+    color: #222222;
+    margin-left: 17px;
+}
+.sam6{
+    background-color:#FAFAFA;
+}
+.sam6:hover{
+    background-color:  #ECECEC;
+}
+.sam7{
+    font-size: 16px;
+    font-family: apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans TC, Microsoft JhengHei, Meiryo UI, Helvetica, Arial, sans-serif;
+    margin-top: 5px;
+
+}
+.sam7:hover{
+    text-decoration: 1px solid underline;
+}
+.sam8{
+    font-family: apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans TC, Microsoft JhengHei, Meiryo UI, Helvetica, Arial, sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    margin-top: 15px;
+    margin-left: 26px;   
+    cursor: pointer;
+}
+.sam9{
+    font-family: apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans TC, Microsoft JhengHei, Meiryo UI, Helvetica, Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: #222222;
+    margin-left: 26px;
+}
+.sam10{
+    color: #696969;
+    font-size: 17px;
+    font-weight: 700;
+    font-family: apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans TC, Microsoft JhengHei, Meiryo UI, Helvetica, Arial, sans-serif;
+    margin-top: -6px;
+}
+.sam11{
+    font-size: 17px;
+    font-weight: 400;
+    margin-top: 27px;
+    list-style: none;
+    cursor: pointer;
+
+}
+.sam11:hover{
+    text-decoration: underline;
+}
+.sam12{
+    font-size: 13px;
+    font-family: apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans TC, Microsoft JhengHei, Meiryo UI, Helvetica, Arial, sans-serif;
+    color: #696969;
+    margin-left: 9.3%;
+    margin-top: 25px;
+    margin-bottom: 25px;
+    float: left;
+}
+.sam13{
+    font-size: 13px;
+    font-family: apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans TC, Microsoft JhengHei, Meiryo UI, Helvetica, Arial, sans-serif;
+    color: #696969;
+    list-style: none;
+    float: left;
+    margin-top: 17px;
+    margin-left: 17px;
+}

@@ -1,0 +1,291 @@
+.tan1{
+    font-family: "Fraunces",serif;
+    font-size: 40px;
+    color:#300708;
+    text-align: center;
+    font-weight: 400;
+    margin-top: 135px;
+}
+.tan2{
+    margin-left: 36.3%;
+    font-size: 24px;
+    font-family: "Fraunces",serif;
+    color: #56544e;
+    margin-top: 3px;
+}
+.tan3{
+    margin-left: 7.5%;
+    width: 42.1%;
+    height: 759px;
+    float: left;
+    border-radius: 10px;
+    margin-top: 47px;
+}
+.tan4{
+    height: 376px;
+    width: 42.1%;
+    float: left;
+    margin-left: 8px;
+    border-radius: 10px;
+    margin-top: 47px;
+}
+.tan5{
+    height: 380px;
+    width: 42.1%;
+    float: left;
+    margin-left: 9px;
+    border-radius: 10px;
+    margin-top: 5px;
+}
+.tan6{
+    font-family: "Fraunces",serif;
+    font-size: 40px;
+    color:#000;
+    margin-left: 31.4%;
+    font-weight: 400;
+    margin-top: 94px; 
+    line-height: 48px;  
+}
+.tan7{
+    margin-left: 41.3%;
+    font-size: 24px;
+    font-family: "Fraunces",serif;
+    color: #56544e;
+    margin-top: 0px;
+    font-weight: 300;
+}
+.tan8{
+    height: 370px;
+    width: 23.2%;
+    border-radius: 10px;
+    margin-top: 50px;
+    float: left;
+}
+.tan9{
+    font-family: "Fraunces",serif;
+    font-size: 18px;
+    margin-top: 10px;
+    text-align: center;
+}
+.tan10{
+    height: 335px;
+    width: 23.2%;
+    border-radius: 10px;
+    margin-top: 40px;
+    float: left;
+}
+.tan11{
+    height: 500px;
+    width: 32.5%;
+    border-radius: 10px;
+    margin-top: 50px;
+    float: left;
+    
+}
+.tan12{
+    font-family: "Fraunces",serif;
+    text-align: center;
+    font-size: 22px;
+    margin-top: 9px;
+    color: #56544E;
+}
+.tan13{
+    height: 383px;
+    width: 39.8%;
+    border-radius: 12px;
+    margin-left: 9.9%;
+    float: left;
+}
+.tan14{
+    margin-left: 7.6%;
+    font-family: "Fraunces",serif;
+    font-size: 40px;
+    font-weight: 400;
+    color: #fff;
+    padding-top: 60.1px;
+}
+.tan15{
+    height: 44px;
+    width: 11%;
+    background-color: #B8B1A7;
+    border-radius: 60px;
+    float: left;
+    margin-top: 63px;
+    margin-left: 8px;
+}
+.tans15{
+    vertical-align: 5px;
+    color: white;
+    font-family: Fraunces,serif;
+    font-size: 14px;
+    margin-left: 6px;
+    font-weight: 600;
+}
+.tan16{
+    font-family: "Fraunces",serif;
+    font-size: 20px;
+    color: white;
+    margin-left: 7.6%;
+    margin-top: 8.2px;
+    font-weight: 400;
+}
+.diamond{
+    font-family: "Fraunces",serif;
+    font-size: 40px;
+    color: #300708;
+    text-align: center;
+    margin-top: 105.5px;
+}
+.trendsetting{
+    font-family: "Fraunces",serif;
+    font-size: 24px;
+    color: #56544e;
+    font-weight: 300;
+    text-align: center;
+    margin-top: -0.4px;
+}
+.img{
+    height: 543px;
+    width: 24%;
+    float: left;
+    margin-top: 40px;
+    cursor: pointer;
+}
+.tanishq{
+    font-size: 72px;
+    font-family: "Fraunces",serif;
+    text-align: center;
+    padding-top: 15.7%;
+    padding-left: 13px;
+
+}
+.you{
+    text-align: center;
+    color:  #7F7F7F;
+    font-size: 24px;
+    font-family: "Fraunces",serif;
+    margin-left: 13px;
+}
+.Qual{
+    margin-left: 33px;
+    font-size: 20px;
+    font-family: "Fraunces",serif;
+    margin-top: 1.5px;
+    color: #300708;
+}
+.ship{
+    font-size: 20px;
+    font-family: "Fraunces",serif;
+    margin-left: -2px;
+    color: #300708;
+}
+.Ethic{
+    font-size: 20px;
+    font-family: "Fraunces",serif;
+    margin-left: 26px;
+    margin-top: 2px;
+    color: #300708;
+}
+.source{
+    font-size: 20px;
+    font-family: "Fraunces",serif;
+    margin-left: 29px;
+    color: #300708;
+}
+.hundred{
+    font-size: 20px;
+    font-family: "Fraunces",serif;
+    color: #300708;
+    text-align: center;
+    margin-top: 2px;
+    margin-left: -4px;
+}
+.Transper{
+    font-size: 20px;
+    font-family: "Fraunces",serif;
+    color: #300708;
+    margin-left: 2px;
+}
+.Exchange{
+    text-align: center;
+    font-size: 40px;
+    font-family: "Fraunces",serif;
+    margin-top: 50px;
+}
+.Trust{
+    text-align: center;
+    font-size: 24px;
+    font-family: "Fraunces",serif;
+    color: #56544e;
+    font-weight: 300;
+}
+.moment{
+    text-align: center;
+    font-size: 24px;
+    font-family: "IBM Plex Sans",sans-serif;
+    font-style: italic;
+    color: #767469;
+    font-weight: 400;
+    margin-top: 20px;
+}
+.moments{
+    text-align: center;
+    font-size: 24px;
+    font-family: "IBM Plex Sans",sans-serif;
+    font-style: italic;
+    color: #767469;
+    font-weight: 400;
+}
+.tanish{
+    text-align: center;
+    color: #300708;
+    font-family: "Fraunces",serif;
+    font-size: 20px;
+    margin-top: 2px;
+}
+.complete{
+    color: #300708;
+    font-family: "Fraunces",serif;
+    font-size: 20px;
+}
+.Exchanges{
+    text-align: center;
+    color: #300708;
+    font-family: "Fraunces",serif;
+    font-size: 20px;
+}
+.curated{
+    font-size: 40px;
+    font-family: "Fraunces",serif;
+    text-align: center;
+    margin-top: 120px;
+
+}
+.shop{
+    font-size: 24px;
+    font-family: "Fraunces",serif;
+    color: #56544e;
+    text-align: center;
+    font-weight: 300;
+}
+.jewellery{
+    color: #56544E;
+    cursor: pointer;
+    font-size: 22px;
+    font-family: "Fraunces",serif;
+    text-align: center;
+    margin-top: 8px;
+}
+.giftofchoice{
+    font-size: 64px;
+    font-family: "Fraunces",serif;
+    margin-left: 23.4%;
+    color: #832729;
+    padding-top: 23.3%;
+}
+.Breathtaking{
+    margin-left: 23.4%;
+    font-size: 20px;
+    color: #56544e;
+    font-family: "IBM Plex Sans",sans-serif;
+}
